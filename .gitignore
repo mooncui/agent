@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+data/pm_counters.csv
+data/app_logs.jsonl
+*.png
+.env
